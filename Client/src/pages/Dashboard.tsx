@@ -269,49 +269,6 @@ export default function Dashboard() {
           )}
         </motion.div>
 
-        {/* Right Column: Platform Info Quick Actions (Takes 1 column) */}
-        <motion.div
-          variants={itemVariants}
-          className="glass-card rounded-2xl p-6 flex flex-col justify-between space-y-6"
-        >
-          <div className="space-y-4">
-            <h3 className="text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
-              <Briefcase className="w-5 h-5 text-brand-500 animate-pulse" />
-              Agent Hub Insights
-            </h3>
-            <p className="text-xs text-slate-500 dark:text-slate-400 leading-normal">
-              Smart Leads is structured using clean engineering standards. Explore key facets of your client database inside the platform:
-            </p>
-
-            <ul className="space-y-3.5">
-              <li className="flex items-start gap-2.5 text-xs">
-                <span className="w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0 mt-1.5" />
-                <div>
-                  <strong className="text-slate-800 dark:text-slate-200">Role-Based Gateways (RBAC)</strong>
-                  <p className="text-slate-400 mt-0.5">Admins manage role definitions, assignments, and deletion. Sales focus onassigned queues.</p>
-                </div>
-              </li>
-              <li className="flex items-start gap-2.5 text-xs">
-                <span className="w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0 mt-1.5" />
-                <div>
-                  <strong className="text-slate-800 dark:text-slate-200">Advanced Telemetry</strong>
-                  <p className="text-slate-400 mt-0.5">Filter by sources and status on the Leads page, or drill deep using Recharts telemetry graphs.</p>
-                </div>
-              </li>
-              <li className="flex items-start gap-2.5 text-xs">
-                <span className="w-1.5 h-1.5 rounded-full bg-brand-500 shrink-0 mt-1.5" />
-                <div>
-                  <strong className="text-slate-800 dark:text-slate-200">JWT Security Token Rotation</strong>
-                  <p className="text-slate-400 mt-0.5">Automatic access refresh mechanisms occur seamlessly under the hood without interrupting UX flow.</p>
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          <div className="p-4 rounded-xl bg-slate-55/30 dark:bg-dark-950/20 border border-slate-100 dark:border-slate-800/40 text-[11px] text-slate-400 dark:text-slate-455">
-            Smart Leads Dashboard v1.0.0 MERN + TypeScript Architecture
-          </div>
-        </motion.div>
       </div>
     </motion.div>
   );

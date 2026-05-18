@@ -1,10 +1,10 @@
-# Smart Leads Dashboard 📈
+# Smart Leads Dashboard 
 
 Smart Leads Dashboard is a production-grade, enterprise-ready **MERN (MongoDB, Express, React, Node)** Lead Management application fully written in **TypeScript**. It features a modern SaaS glassmorphic dashboard design, strict Role-Based Access Control (RBAC), advanced backend-powered query filters, JWT token rotation strategies, rich Recharts telemetry insights, and multi-container Docker deployment pipelines.
 
 ---
 
-## 🚀 Key Features
+##  Key Features
 
 * **Strict TypeScript Implementation**: 100% type-safe codebase, leveraging interface abstractions and avoiding `any` completely.
 * **Role-Based Access Control (RBAC)**: Enforces boundaries between **Admin** (create/edit/delete leads, export CSVs, adjust user roles) and **Sales Agents** (create leads, edit assigned leads, view personal queue).
@@ -16,15 +16,15 @@ Smart Leads Dashboard is a production-grade, enterprise-ready **MERN (MongoDB, E
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### Backend (Server)
 * **Node.js** & **Express.js** (TypeScript)
-* **MongoDB** & **Mongoose ORM**
+* **MongoDB** 
 * **JWT (JsonWebToken)** & **Bcryptjs** (hashing)
 * **Zod** (strict request validation middleware)
 * **Helmet**, **CORS**, **Express Rate Limit** (security)
-* **Morgan** & **dotenv** (telemetry)
+* **dotenv** (telemetry)
 
 ### Frontend (Client)
 * **React 18** (Vite + TypeScript)
@@ -34,11 +34,11 @@ Smart Leads Dashboard is a production-grade, enterprise-ready **MERN (MongoDB, E
 * **React Hook Form** + **Zod Resolvers**
 * **Recharts** (SVG charts)
 * **Framer Motion** (animations)
-* **React CSV** & **Lucide React** (utilities)
+* **React CSV** (utilities)
 
 ---
 
-## 📁 Scalable Directory Abstraction
+##  Scalable Directory Abstraction
 
 ```
 Smart-Leads-Dashboard/
@@ -74,7 +74,7 @@ Smart-Leads-Dashboard/
 
 ---
 
-## ⚡ Quick Start: Running with Docker Compose
+##  Quick Start: Running with Docker Compose
 
 To build and launch the entire multi-container architecture instantly (Node Backend + React Nginx Frontend + MongoDB Database):
 
@@ -101,7 +101,7 @@ To build and launch the entire multi-container architecture instantly (Node Back
 
 ---
 
-## 🔧 Local Development Installation
+##  Local Development Installation
 
 ### Prerequisites
 * Node.js v18 or v20
@@ -142,7 +142,7 @@ To build and launch the entire multi-container architecture instantly (Node Back
 
 ---
 
-## 🔑 Pre-seeded Demo Accounts
+##  Pre-seeded Demo Accounts
 
 Use these accounts to evaluate role behaviors (passwords are pre-hashed using `bcryptjs`):
 
@@ -153,7 +153,7 @@ Use these accounts to evaluate role behaviors (passwords are pre-hashed using `b
 
 ---
 
-## 📖 Centralized API Blueprint
+##  Centralized API Blueprint
 
 All responses use a standardized JSON payload structure:
 * **Success**: `{ success: true, message: "...", data: {}, meta: {} }`
@@ -179,7 +179,7 @@ All responses use a standardized JSON payload structure:
 
 ---
 
-## 🧪 Running Unit & Integration Tests
+##  Running Unit & Integration Tests
 
 The project includes pre-configured **Supertest + Jest** integration test suites:
 

@@ -1,0 +1,86 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans antialiased bg-slate-50 text-slate-900 transition-colors duration-300;
+  }
+  body.dark {
+    @apply bg-dark-950 text-slate-100;
+  }
+
+  /* Custom subtle scrollbar styling */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    @apply bg-transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    @apply bg-slate-300 dark:bg-dark-700 rounded-full transition-colors hover:bg-slate-400 dark:hover:bg-dark-600;
+  }
+}
+
+@layer components {
+  /* High-end Glassmorphic Card */
+  .glass-card {
+    @apply bg-white/75 dark:bg-dark-900/70 backdrop-blur-xl border border-slate-200/60 dark:border-slate-800/50 shadow-glass-light dark:shadow-glass-dark transition-all duration-300;
+  }
+
+  /* Interactive High-end Glassmorphic Card with scale */
+  .glass-card-interactive {
+    @apply glass-card hover:translate-y-[-2px] hover:border-brand-500/30 dark:hover:border-brand-500/20 hover:shadow-brand-500/5 dark:hover:shadow-brand-500/5 cursor-pointer;
+  }
+
+  /* Reusable Premium Glassmorphic Inputs */
+  .glass-input {
+    @apply bg-slate-50/70 dark:bg-dark-950/60 backdrop-blur-md border border-slate-200 dark:border-slate-800 focus:border-brand-500 dark:focus:border-brand-500 focus:ring-2 focus:ring-brand-500/20 focus:outline-none transition-all duration-200 rounded-xl px-4 py-2.5 w-full text-sm placeholder:text-slate-400 dark:placeholder:text-slate-500 text-slate-900 dark:text-slate-100; 
+  }
+
+  /* Premium Gradient Text */
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-500 via-violet-500 to-indigo-500;
+  }
+
+  /* Pulsing Ambient Orbs */
+  .glow-orb {
+    @apply absolute rounded-full filter blur-[120px] opacity-20 dark:opacity-30 animate-pulse pointer-events-none;
+  }
+}
+
+/* Animations for toast or loaders */
+@keyframes shimer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.skeleton-shimmer {
+  background: linear-gradient(90deg, #e2e8f0 25%, #cbd5e1 50%, #e2e8f0 75%);
+  background-size: 200% 100%;
+  animation: shimer 1.5s infinite linear;
+}
+
+.dark .skeleton-shimmer {
+  background: linear-gradient(90deg, #1e293b 25%, #334155 50%, #1e293b 75%);
+  background-size: 200% 100%;
+  animation: shimer 1.5s infinite linear;
+}
+
+/* Custom styles for Recharts Tooltips to integrate with Dark Theme */
+.recharts-default-tooltip {
+  @apply !bg-white/90 dark:!bg-dark-900/90 !border-slate-200 dark:!border-slate-800 !rounded-xl !shadow-lg !backdrop-blur-md !text-slate-800 dark:!text-slate-100 !px-4 !py-3 !font-sans !text-xs !border !outline-none !shadow-glass-light dark:!shadow-glass-dark;
+}
+.recharts-tooltip-label {
+  @apply !font-semibold !mb-1.5 !text-slate-900 dark:!text-white;
+}
+.recharts-tooltip-item {
+  @apply !py-0.5;
+}
